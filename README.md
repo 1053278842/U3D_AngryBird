@@ -15,7 +15,7 @@ Unity 2019.3.2f1 的 2D 工程，按住小鸟往后拖、松手发射，撞掉�
 ## 能干什么
 
 - **直接玩**：Release 里有 Windows 免安装包，解压双击 `AngryBird.exe`。
-- **改关卡**：`Assets/Scenes` 下四个场景（Loading / Game / Level / BladeMaster 示例），用 Unity 打开即可编辑。
+- **改关卡**：实际关卡在 `Assets/Scenes/Game.unity`（`Level`、`Loading` 是空场景），用 Unity 打开即可编辑。
 - **看实现**：弹弓用 `SpringJoint2D`，拖拽用鼠标世界坐标换算，猪的受伤按碰撞相对速度阈值判定。
 - **换素材**：`Assets/Image` 里有小鸟、绿猪、木头、石头的精灵图，都是教程素材。
 
