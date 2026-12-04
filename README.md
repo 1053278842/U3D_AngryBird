@@ -4,7 +4,7 @@
 
 Unity 2019.3.2f1 的 2D 工程，按住小鸟往后拖、松手发射，撞掉所有绿猪过关。素材来自教程，代码是自己跟着敲的。
 
-![游戏主菜单](docs/images/menu.png)
+![游戏画面](docs/images/gameplay.png)
 
 ## 这是什么
 

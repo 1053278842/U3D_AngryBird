@@ -14,9 +14,9 @@ public static class BuildAngryBird
     {
         string[] scenes =
         {
-            "Assets/Scenes/Loading.unity",
             "Assets/Scenes/Game.unity",
-            "Assets/Scenes/Level.unity"
+            "Assets/Scenes/Level.unity",
+            "Assets/Scenes/Loading.unity"
         };
 
         Directory.CreateDirectory("Build");
